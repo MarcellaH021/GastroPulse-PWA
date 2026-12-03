@@ -1,0 +1,1 @@
+Coloque aqui os ícones icon-192.png e icon-512.png do aplicativo (formato PNG).
